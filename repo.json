@@ -1,0 +1,9 @@
+{
+  "name": "Random Episode",
+  "description": "Play a random episode of any series in CloudStream. Also lists CloudSync.",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/ahandro1/cloudstream-random-episode-plugin/builds/plugins.json",
+    "https://raw.githubusercontent.com/ahandro1/cloudsync-plugin/builds/plugins.json"
+  ]
+}
